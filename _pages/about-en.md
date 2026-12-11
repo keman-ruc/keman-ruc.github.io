@@ -18,11 +18,11 @@ Associate Professor | Wu Yuzhang Young Scholar, Renmin University of China
 School of Information, Renmin University of China<br>
 Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 
-**Graduate Supervision**: Master's and doctoral supervisor in Electronic Information; master's supervisor in Management Science and Engineering.
+**Graduate Supervision**: Master's and doctoral supervisor in Computer Science and Information System; master's supervisor in Management Science and Engineering.
 
 ## Academic Affiliations and Professional Roles
 
-- Adjunct Research Fellow, **MIT Sloan School of Management**
+- Research Affiliate, **MIT Sloan School of Management**
 - Adjunct Research Fellow, **Institute of Artificial Intelligence, Renmin University of China**
 - Jointly Appointed Research Fellow, **Research and Development Center for Data Elements, Renmin University of China**
 - Executive Committee Member, **CCF Committee on Data Governance Development**
