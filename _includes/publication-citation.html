@@ -1,3 +1,15 @@
 <li class="publication-citation" id="publication-{{ include.publication.id | slugify }}">
-  {{ include.publication.citation }} <a class="publication-access" href="{{ include.publication.url | escape }}" aria-label="Access {{ include.publication.title | escape }}">Access link</a>
+  {{ include.publication.citation }}
+  {% if include.publication.correspondence_status != "verified" %}
+    <span class="publication-correspondence-note">
+      {% if page.permalink == "/" %}
+        {% if include.publication.correspondence_status == "not_designated" %}(原文未标注通讯作者){% else %}(通讯作者待核实){% endif %}
+      {% else %}
+        {% if include.publication.correspondence_status == "not_designated" %}(Corresponding author not specified){% else %}(Corresponding author unverified){% endif %}
+      {% endif %}
+    </span>
+  {% endif %}
+  {% if include.publication.url and include.publication.url != "" %}
+    <a class="publication-access" href="{{ include.publication.url | escape }}" aria-label="Access {{ include.publication.title | escape }}">Access link</a>
+  {% endif %}
 </li>

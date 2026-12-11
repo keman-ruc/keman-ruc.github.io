@@ -35,8 +35,10 @@ Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 
 （待补充）
 
-## 精选发表
+## 论文发表
 
 [全部发表论文]({{ '/publications/' | relative_url }})
+
+{% include publication-legend.html lang="zh" %}
 
 {% include publication-list.html selected=true heading_level=3 %}

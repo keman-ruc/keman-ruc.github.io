@@ -65,3 +65,13 @@
     white-space: nowrap;
   }
 }
+
+.publication-legend,
+.publication-correspondence-note {
+  font-size: 0.85em;
+}
+
+.publication-citation .corresponding-author {
+  margin-left: 0.08em;
+  font-weight: 700;
+}

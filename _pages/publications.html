@@ -9,6 +9,8 @@ author_profile: true
   <p class="wordwrap">You can also find my articles on <a href="{{ site.author.googlescholar | escape }}">my Google Scholar profile</a>.</p>
 {% endif %}
 
+{% include publication-legend.html %}
+
 {% include publication-list.html %}
 
 {% assign preprints = site.data.publications | where: "preprint", true %}

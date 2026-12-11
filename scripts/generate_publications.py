@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import yaml
+from pybtex.backends.plaintext import Backend as PlaintextBackend
 from pybtex.database import parse_file
 from pybtex.richtext import Text
 
@@ -22,18 +23,26 @@ from pybtex.richtext import Text
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "files" / "publications.bib"
 OUTPUT = ROOT / "_data" / "publications.yml"
+CORRESPONDENCE = ROOT / "files" / "corresponding_authors.yml"
 
+# Homepage papers: all 15 rows in 黄科满论文清单.xlsx,
+# 论文发表!C3:C17, regardless of column K (reviewed 2026-12-10).
 SELECTED = {
-    "DBLP:conf/aaai/ZhongHD26",
-    "DBLP:conf/aaai/WangHLLD26",
+    "Manual:conf/aaai/HuangYMJZ27",
+    "Manual:journals/jos/HeHLLFD26",
     "DBLP:journals/tse/WangLHD26",
+    "DBLP:conf/aaai/WangHLLD26",
+    "DBLP:conf/aaai/ZhongHD26",
+    "DBLP:journals/ijinfoman/WangZHL26",
+    "Manual:journals/itp/HuangWZL26",
     "DBLP:conf/kdd/LiFJLLHD26",
+    "Manual:conf/emnlp/WangHLLDP26",
+    "Manual:journals/gdn/LuYHYZ25",
     "DBLP:journals/compsec/WangTHL25",
-    "DBLP:conf/icws/WangL0H024",
+    "DBLP:journals/jwe/YanHS25",
     "DBLP:journals/pacmhci/HuangZC22",
-    "DBLP:journals/compsec/QuXSHQL22",
     "Manual:sloan/PearlsonHuang2022",
-    "Manual:sloan/HuangSiegelPearlsonMadnick2019",
+    "DBLP:journals/concurrency/WangFHC21",
 }
 
 # This preprint's title changed slightly on publication; title matching alone
@@ -82,7 +91,7 @@ LOWERCASE = set("a an the and but or nor for so yet as at by down from in into o
 
 def plain(value):
     """Decode BibTeX braces, accents, and escaped URL characters."""
-    return " ".join(Text.from_latex(value).render_as("text").split())
+    return " ".join(Text.from_latex(value).render(PlaintextBackend()).split())
 
 
 def escape(value):
@@ -121,16 +130,51 @@ def person_name(person, inverted=False):
     return name + (", " + suffix if suffix else "")
 
 
-def people(persons, invert_first=True):
-    displayed = persons[:3] if len(persons) > 6 else persons
-    names = [person_name(person, invert_first and i == 0) for i, person in enumerate(displayed)]
-    if len(persons) > 6:
-        return ", ".join(names) + ", et al."
+def join_people(names, invert_first=True):
     if len(names) == 2:
         return (", and " if invert_first else " and ").join(names)
     if len(names) > 2:
         return ", ".join(names[:-1]) + ", and " + names[-1]
     return "".join(names)
+
+
+def people(persons, invert_first=True, abbreviate=False):
+    # Authors are always complete; only long lists of proceedings editors
+    # retain Chicago's abbreviation convention.
+    displayed = persons[:3] if abbreviate and len(persons) > 6 else persons
+    names = [person_name(person, invert_first and i == 0) for i, person in enumerate(displayed)]
+    if abbreviate and len(persons) > 6:
+        return ", ".join(names) + ", et al."
+    return join_people(names, invert_first)
+
+
+def author_citation(persons, corresponding):
+    names = []
+    for i, person in enumerate(persons):
+        name = escape(person_name(person, inverted=i == 0))
+        if person_name(person) in corresponding:
+            name += '<sup class="corresponding-author" title="Corresponding author">*</sup>'
+        names.append(name)
+    return join_people(names)
+
+
+def correspondence_for(key, entry, metadata):
+    record = metadata.get(key, {"status": "unverified", "authors": [], "sources": []})
+    status = record.get("status")
+    authors = record.get("authors", [])
+    if status not in {"verified", "not_designated", "unverified"}:
+        raise ValueError("Invalid corresponding-author status: " + key)
+    if not isinstance(authors, list) or len(authors) != len(set(authors)):
+        raise ValueError("Invalid corresponding-author list: " + key)
+    known = {person_name(person) for person in entry.persons.get("author", [])}
+    if not set(authors).issubset(known):
+        raise ValueError("Corresponding author is absent from the paper's author list: " + key)
+    if status == "verified":
+        if not authors or not record.get("sources"):
+            raise ValueError("Verified corresponding authors require names and evidence: " + key)
+    elif authors:
+        raise ValueError("Unverified or undesignated authors must not receive markers: " + key)
+    return status, authors
 
 
 def page_range(value):
@@ -154,17 +198,24 @@ def page_range(value):
 
 def normalized_title(entry):
     value = unicodedata.normalize("NFKD", plain(entry.fields["title"]))
-    return re.sub(r"[^a-z0-9]", "", value.casefold())
+    return "".join(c for c in value.casefold() if c.isalnum())
 
 
 def is_preprint(entry):
     return plain(entry.fields.get("journal", "")) == "CoRR"
 
 
+def is_accepted(entry):
+    return entry.fields.get("pubstate", "").casefold() == "accepted"
+
+
 def access_url(entry):
     fields = entry.fields
     url = plain(fields.get("url", ""))
     doi = plain(fields.get("doi", ""))
+    # An accepted paper may not yet have a public article page or DOI.
+    if not url and not doi and is_accepted(entry):
+        return ""
     # Use the supplied DOI resolver URL to preserve its original casing.
     if doi and "doi.org/" not in url:
         url = "https://doi.org/" + re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", doi, flags=re.I)
@@ -186,22 +237,24 @@ def book_title(key, fields):
     return title.split(", ")[0]
 
 
-def citation(key, entry):
+def citation(key, entry, corresponding):
     f = entry.fields
     authors = people(entry.persons.get("author", []))
     title = headline(plain(f["title"]))
     title_end = "" if title.endswith(("?", "!", ".")) else "."
     author_end = "" if authors.endswith(".") else "."
-    result = escape(authors + author_end) + " “" + escape(title + title_end) + "” "
+    result = author_citation(entry.persons.get("author", []), corresponding) + author_end + " “" + escape(title + title_end) + "” "
     year = f["year"]
     if is_preprint(entry):
         arxiv_id = plain(f.get("volume", "")).removeprefix("abs/")
         return result + "arXiv preprint, arXiv:" + escape(arxiv_id) + " (" + year + ")."
     if entry.type == "inproceedings":
         result += "In <em>" + escape(book_title(key, f)) + "</em>"
+        if is_accepted(entry):
+            return result + ". Accepted for publication, " + year + "."
         editors = entry.persons.get("editor", [])
         if editors:
-            result += ", edited by " + escape(people(editors, invert_first=False))
+            result += ", edited by " + escape(people(editors, invert_first=False, abbreviate=True))
         if f.get("pages"):
             result += ", " + escape(page_range(f["pages"]))
         result += ". "
@@ -236,6 +289,9 @@ def citation(key, entry):
 
 def generate():
     entries = parse_file(str(SOURCE)).entries
+    metadata = yaml.safe_load(CORRESPONDENCE.read_text(encoding="utf-8")) or {}
+    if not isinstance(metadata, dict) or set(metadata) - set(entries):
+        raise ValueError("Corresponding-author metadata contains unknown publication IDs")
     published_titles = {normalized_title(e): k for k, e in entries.items() if not is_preprint(e)}
     records, suppressed = [], []
     for key, entry in entries.items():
@@ -246,13 +302,17 @@ def generate():
                 raise ValueError("Published replacement is absent: " + replacement)
             suppressed.append((key, replacement))
             continue
+        correspondence_status, corresponding = correspondence_for(key, entry, metadata)
         records.append({
             "id": re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-"),
             "source_id": key,
             "title": headline(plain(entry.fields["title"])),
             "year": int(entry.fields["year"]),
             "authors": people(entry.persons.get("author", [])),
-            "citation": citation(key, entry),
+            "author_list": [person_name(person) for person in entry.persons.get("author", [])],
+            "corresponding_authors": corresponding,
+            "correspondence_status": correspondence_status,
+            "citation": citation(key, entry, corresponding),
             "url": access_url(entry),
             "selected": key in SELECTED,
             "preprint": preprint,
@@ -263,9 +323,11 @@ def generate():
     records.sort(key=lambda r: (-r["year"], r["authors"].casefold(), r["title"].casefold()))
     if len({r["id"] for r in records}) != len(records):
         raise ValueError("Duplicate publication IDs")
-    content = "# Generated by scripts/generate_publications.py; edit files/publications.bib.\n"
+    content = "# Generated by scripts/generate_publications.py; edit files/publications.bib and files/corresponding_authors.yml.\n"
     content += yaml.safe_dump(records, allow_unicode=True, sort_keys=False, width=120)
-    print(f"Source: {len(entries)}; displayed: {len(records)}; published: {sum(not r['preprint'] for r in records)}; preprints: {sum(r['preprint'] for r in records)}; selected: {sum(r['selected'] for r in records)}")
+    accepted = sum(is_accepted(entries[r['source_id']]) for r in records)
+    preprints = sum(r['preprint'] for r in records)
+    print(f"Source: {len(entries)}; displayed: {len(records)}; published: {len(records) - accepted - preprints}; accepted: {accepted}; preprints: {preprints}; selected: {sum(r['selected'] for r in records)}")
     for preprint, published in suppressed:
         print(f"Suppressed duplicate: {preprint} -> {published}")
     return content

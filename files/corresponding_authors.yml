@@ -1,0 +1,623 @@
+# Corresponding-author evidence for the shared publication lists.
+# Names must match files/publications.bib; unverified records never receive a star.
+Manual:journals/itp/HuangWZL26:
+  status: unverified
+  authors: []
+  sources:
+  - https://www.emerald.com/itp/article-abstract/39/4/1626/1276043/From-fear-to-act-enhancing-older-adults?redirectedFrom=fulltext
+  note: Publisher Author & Article Information singles out Jilei Zhou with the statement Jilei Zhou can be contacted at, but
+    accessible article text has no explicit Corresponding author label. Identity left unverified pending footnote or metadata
+    corroboration.
+DBLP:conf/kdd/LiFJLLHD26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://doi.org/10.1145/3770855.3817513
+  - https://dl.acm.org/doi/pdf/10.1145/3770855.3817513
+  - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D10,J10; confirmed 2026-12-10.'
+  note: ACM article and PDF inaccessible; author personal-page listing and DBLP result provide no corresponding-author designation.
+    The designation is now based on the website owner's supplied workbook, which explicitly marks Keman Huang as the sole corresponding
+    author, not a newly verified publisher footnote.
+DBLP:conf/icws/LiuWHD26:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS72778.2026.00033
+  - https://ieeexplore.ieee.org/document/11670211/
+  note: DOI resolved to IEEE Xplore; publisher page blocked by verification/access failure. Title searches did not expose
+    the paper author footnotes.
+DBLP:conf/acl/WangYWMYWHD26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://aclanthology.org/2026.findings-acl.597.pdf
+  note: Published PDF page 1 footnote explicitly identifies Keman Huang as corresponding author; first-two-author equal contribution
+    is a separate statement.
+DBLP:journals/tse/WangLHD26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://doi.org/10.1109/TSE.2026.3656819
+  - https://ieeexplore.ieee.org/document/11360750/
+  - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D5,J5; confirmed 2026-12-10.'
+  note: DOI resolved to IEEE Xplore; publisher page blocked by verification/access failure. Title searches did not expose
+    the paper author footnotes.
+    The designation is now based on the website owner's supplied workbook, which explicitly marks Keman Huang as the sole corresponding
+    author, not a newly verified publisher footnote.
+DBLP:conf/aaai/WangHLLD26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://ojs.aaai.org/index.php/AAAI/article/view/41134/45095
+  note: Published PDF page 1 marks only Keman Huang with an asterisk and defines the asterisk as Corresponding author.
+DBLP:journals/corr/abs-2608-28264:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://arxiv.org/html/2608.28264v1
+  note: Author-supplied preprint author footnote explicitly identifies Keman Huang as corresponding author.
+DBLP:journals/ijinfoman/WangZHL26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://www.scribd.com/document/1046729881/1-s2-0-S0268401225001410-main-15th-april
+  - https://doi.org/10.1016/j.ijinfomgt.2025.103009
+  note: 'Publisher paper reproduced on Scribd, first page: Keman Huang has the a,b,* author marker; the asterisk footnote
+    explicitly identifies the corresponding author at the School of Information, Renmin University of China. The publisher
+    full-text gateway was inaccessible during verification.'
+DBLP:conf/iwqos/XiaZLCHPD26:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/IWQoS70441.2026.11661191
+  - https://ieeexplore.ieee.org/document/11661191/
+  note: DOI resolved to IEEE Xplore; publisher page blocked by verification/access failure. Title searches did not expose
+    the paper author footnotes.
+DBLP:conf/aaai/ZhongHD26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://ojs.aaai.org/index.php/AAAI/article/view/39026/42988
+  note: Published PDF page 1 marks only Keman Huang with an asterisk and defines the asterisk as Corresponding author.
+Manual:journals/gdn/LuYHYZ25:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://link.springer.com/article/10.1007/s10726-024-09912-x
+  note: Publisher Author Information explicitly lists Keman Huang under Corresponding author.
+DBLP:journals/compsec/WangTHL25:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://arxiv.org/pdf/2409.14058
+  - https://doi.org/10.1016/j.cose.2024.104113
+  note: Author-supplied preprint page 1 marks only Keman Huang with an asterisk and defines it as Corresponding author; publisher
+    landing page inaccessible.
+DBLP:journals/jwe/YanHS25:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://doi.org/10.13052/jwe1540-9589.2447
+  - https://arxiv.org/pdf/2403.01507
+  - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D14,J14; confirmed 2026-12-10.'
+  note: Publisher DOI inaccessible. Earlier author preprint has asterisk at Keman Huang but no legend defining the asterisk
+    as corresponding author, so no inference made.
+    The designation is now based on the website owner's supplied workbook, which explicitly marks Keman Huang as the sole corresponding
+    author, not a newly verified publisher footnote.
+DBLP:journals/isjgp/MadnickHM24:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://www.tandfonline.com/doi/abs/10.1080/19393555.2023.2201482
+  note: Publisher author block explicitly attaches Correspondence to Keman Huang; verified in indexed publisher page.
+DBLP:conf/icws/WangL0H024:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS62655.2024.00130
+  - https://ieeexplore.ieee.org/document/10707479/
+  note: DOI resolved to IEEE Xplore; publisher page blocked by verification/access failure. Title searches did not expose
+    the paper author footnotes.
+DBLP:journals/corr/abs-2403-17674:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://arxiv.org/html/2403.17674v1
+  note: Author-supplied preprint author block attaches Corresponding author footnote to Keman Huang; equal contribution applies
+    separately to first two authors.
+Manual:hbr/HuangWWM23:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://hbr.org/2023/05/the-devastating-business-impacts-of-a-cyber-breach
+  note: Website owner confirmed Keman Huang as the corresponding author on 2026-10-22. The publisher URL identifies the
+    article; the correspondence designation is based on this confirmation, not an explicit label on the publisher page.
+Manual:journals/cee/ZhangXYH23:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://www.nature.com/articles/s43247-023-01101-z
+  note: Publisher Author Information explicitly lists Keman Huang under Corresponding author; verified in indexed publisher
+    page.
+DBLP:journals/pacmhci/HuangZC22:
+  status: verified
+  authors:
+  - Jilei Zhou
+  sources:
+  - https://courses.cs.umbc.edu/graduate/691/spring24/pdf/3555595.pdf
+  - https://doi.org/10.1145/3555595
+  note: Published ACM PDF page 1, hosted by a university course, explicitly states Jilei Zhou is the corresponding author.
+Manual:sloan/PearlsonHuang2022:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://sloanreview.mit.edu/article/design-for-cybersecurity-from-the-start/
+  - https://shop.sloanreview.mit.edu/store/design-for-cybersecurity-from-the-start
+  - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D16,J16; confirmed 2026-12-10.'
+  note: Original article blocked by robots. Official store identifies both authors without a correspondence label, but the
+    original author-information section could not be inspected.
+    The designation is now based on the website owner's supplied workbook. D16 marks Keman Huang with an asterisk; J16 records
+    co-correspondence recognized by the academic committee as sole correspondence. This is user-provided institutional confirmation,
+    not a newly verified designation printed in the original article.
+DBLP:journals/compsec/QuXSHQL22:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1016/j.cose.2022.102891
+  - https://www.sciencedirect.com/science/article/pii/S0167404822002851
+  note: Publisher ScienceDirect page returned 403; available search records list authors without correspondence designation.
+DBLP:conf/hicss/HuangM21:
+  status: unverified
+  authors: []
+  sources:
+  - https://hdl.handle.net/10125/71146
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/concurrency/WangFHC21:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://onlinelibrary.wiley.com/doi/10.1002/cpe.6469
+  note: Wiley author information identifies Keman Huang as Corresponding Author and names him under Correspondence.
+DBLP:conf/icws/ZangZZXH21:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS53863.2021.00027
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/web/HuangM20:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-030-79454-5_1
+  note: 'Springer author-information section: Corresponding author; Correspondence to Keman Huang.'
+DBLP:journals/tsc/HuangZTF20:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/TSC.2016.2646687
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/hicss/HuangP19:
+  status: unverified
+  authors: []
+  sources:
+  - https://hdl.handle.net/10125/60074
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/tsc/HuangZTFC19:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/TSC.2016.2612632
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/pacmhci/HuangYY19:
+  status: not_designated
+  authors: []
+  sources:
+  - https://mingyin.org/paper/CSCW-19/skillnetwork.pdf
+  note: Published ACM-formatted paper hosted by coauthor inspected; first-page byline and Authors addresses list all three
+    equally, no corresponding-author designation.
+DBLP:journals/tsc/HuangYZF19:
+  status: verified
+  authors:
+  - Zhiyong Feng
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-HumanService.pdf
+  note: 'Published IEEE PDF hosted by coauthor; first page explicitly states Corresponding author: Zhiyong Feng.'
+Manual:sloan/HuangSiegelPearlsonMadnick2019:
+  status: not_designated
+  authors: []
+  sources:
+  - https://sloanreview.mit.edu/article/casting-the-dark-web-in-a-new-light/
+  - https://web.mit.edu/smadnick/www/wp/2019-19.pdf
+  note: Publisher byline and complete author biographies plus author-hosted manuscript byline inspected; all four authors
+    listed, no corresponding-author designation.
+DBLP:conf/amcis/HuangCM19:
+  status: unverified
+  authors: []
+  sources:
+  - https://aisel.aisnet.org/amcis2019/digital_government/digital_government/6
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/access/AnFCH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ACCESS.2018.2869852
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/jwsr/BaiFTZHB18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.4018/IJWSR.2018010105
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/iotj/HanLHF18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/JIOT.2018.2801944
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/icws/HeYFCHWF18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2018.00047
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/ksem/HuFCHH18:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-319-99247-1_29
+  note: 'Springer author-information section: Corresponding author; Correspondence to Keman Huang.'
+DBLP:journals/csur/HuangSM18:
+  status: not_designated
+  authors: []
+  sources:
+  - https://web.mit.edu/smadnick/www/wp/2018-08.pdf
+  note: Published ACM-formatted PDF hosted at MIT inspected; first-page byline and Authors addresses list all three equally,
+    no corresponding designation.
+DBLP:conf/icws/SunCFGH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2018.00021
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/IEEEscc/WangCFH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2018.00011
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/access/WangFH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ACCESS.2018.2810848
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/icws/WangFCH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2018.00008
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/sate/ZhangCHFH18:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1007/978-3-030-04272-1_7
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/compsac/HuFHC17:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/COMPSAC.2017.223
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/access/HuFCHLZ17:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://www.researchgate.net/publication/309083135_Accurate_Identification_of_Ontology_Alignments_at_Different_Granularity_Levels
+  note: Author-uploaded accepted manuscript (uploaded by coauthor Zhiyong Feng); first-page author footnote explicitly says
+    Keman Huang is the corresponding author.
+DBLP:conf/IEEEscc/LinFCHTL17:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2017.31
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/concurrency/WangFHT17:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1002/cpe.3984
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/IEEEcloud/YuanBZTH17:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/CLOUD.2017.12
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/icws/YuanFCHY17:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2017.18
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/IEEEscc/HanFCH16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2016.104
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/IEEEscc/HuangYZF16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2016.19
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/icsoc/HuangHCF16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1007/978-3-319-46295-0_16
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:journals/tase/NiFTHB16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/TASE.2015.2466691
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/ictai/YinCFHHZY16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICTAI.2016.0095
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/IEEEscc/ZhangFCHW16:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2016.51
+  note: Attempted publisher DOI or repository source; full author-information section or paper footnote was inaccessible,
+    so no corresponding author inferred.
+DBLP:conf/icws/BaiFHTXC15:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2015.37
+  note: DOI access failed; exact-title search returned bibliographic listings but no inspectable primary-paper author note.
+DBLP:conf/icws/ChenFCHTZ15:
+  status: unverified
+  authors: []
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-Semanitc-ICWS2015.pdf
+  note: Author-hosted published PDF inspected. Keman Huang has an asterisk in the byline, but no corresponding/communication-author
+    legend was found in the full extracted text; the unexplained symbol is insufficient for verification.
+DBLP:journals/ijcim/FanHTZYNC15:
+  status: unverified
+  authors: []
+  sources:
+  - https://www.tandfonline.com/doi/full/10.1080/0951192X.2014.961964
+  - https://www.tandfonline.com/doi/abs/10.1080/0951192X.2014.961964
+  note: Publisher full and abstract pages returned 403; no accessible primary author designation located.
+DBLP:conf/IEEEscc/HuFHC15:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SCC.2015.98
+  note: DOI access failed; title search did not locate an inspectable primary-paper author note.
+DBLP:conf/apscc/HuFCH15:
+  status: unverified
+  authors: []
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-319-26979-5_6
+  - https://page-one.springer.com/pdf/preview/10.1007/978-3-319-26979-5_6
+  note: Publisher chapter page could not be fetched; direct public first-page preview download returned 403.
+DBLP:conf/mobserv/HuangZTF15:
+  status: unverified
+  authors: []
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-Market-MS2015.pdf
+  note: 'Published PDF first-page byline and footnotes inspected: all four authors and their emails are listed, without a
+    corresponding-author designation in that material. Full-paper correspondence designation remains unverified; the first-page
+    absence alone is not conclusive.'
+DBLP:conf/www/LiFHC15:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1145/2740908.2742834
+  note: DOI access failed; title search did not locate an inspectable primary-paper author note.
+DBLP:journals/tcyb/LiuHLZ15:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/TCYB.2014.2318898
+  - https://ieeexplore.ieee.org/document/6811197/
+  note: Located IEEE record, but the publisher page was not accessible and no primary PDF author note was obtained.
+DBLP:journals/concurrency/LiuFHT15:
+  status: unverified
+  authors: []
+  sources:
+  - https://onlinelibrary.wiley.com/doi/10.1002/cpe.3319
+  - https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.3319
+  - https://d3ccyth396mz21.cloudfront.net/publications/failure-analysis-and-tolerance-strategies-in-web-service-ecosystems
+  note: Wiley full/abstract pages were inaccessible. IBM Research bibliographic page lists authors but does not designate
+    a corresponding author.
+DBLP:journals/tsc/XiaFTHZW15:
+  status: verified
+  authors:
+  - Yushun Fan
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-APIClustering.pdf
+  note: 'Author-hosted published PDF, acknowledgments on printed page 685 (PDF page 12), explicitly states: Yushun Fan is
+    the corresponding author.'
+DBLP:journals/tsc/ZhongFHTZ15:
+  status: verified
+  authors:
+  - Yushun Fan
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-TimeAware-TSC.pdf
+  note: 'Author-hosted published PDF, acknowledgments on printed page 366 (PDF page 11), explicitly states: Yushun Fan is
+    the corresponding author.'
+DBLP:journals/ijndc/DuanHCWKD14:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.2991/ijndc.2014.2.1.6
+  note: DOI/publisher access failed, and exact-title search did not locate an inspectable primary-paper author note.
+DBLP:conf/icsoc/HuangLNFCT14:
+  status: not_designated
+  authors: []
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-662-45391-9_43
+  - https://page-one.springer.com/pdf/preview/10.1007/978-3-662-45391-9_43
+  note: Publisher first-page preview downloaded and extracted locally (printed page 510); no corresponding designation appears
+    in the byline or footnotes. Springer chapter page likewise has no corresponding-author section.
+DBLP:journals/tase/HuangFT14:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/TASE.2013.2297026
+  - https://research.ibm.com/publications/recommendation-in-an-evolving-service-ecosystem-based-on-network-prediction
+  note: DOI access failed. IBM Research page confirms authors but does not designate a corresponding author.
+DBLP:conf/icsoc/NiFHBT14:
+  status: verified
+  authors:
+  - Yushun Fan
+  sources:
+  - https://page-one.springer.com/pdf/preview/10.1007/978-3-662-45391-9_32
+  - https://link.springer.com/chapter/10.1007/978-3-662-45391-9_32
+  note: Publisher first-page PDF preview, printed page 419, marks Yushun Fan with an asterisk and explicitly identifies him
+    in the footnote as Corresponding, with his institutional email.
+DBLP:conf/icws/XiaFWHTZB14:
+  status: verified
+  authors:
+  - Yushun Fan
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-DomainAwareServiceRecommendation.pdf
+  note: Author-hosted published PDF, printed page 439, footnote explicitly states that Yushun Fan is the Communication Author.
+DBLP:conf/icws/ZhongFHTZ14:
+  status: verified
+  authors:
+  - Yushun Fan
+  sources:
+  - https://s2.smu.edu/~jiazhang/Papers/JiaZhang-TimeAwareServiceRecommendation.pdf
+  note: Author-hosted published PDF, printed page 25, marks Yushun Fan with an asterisk; the first-page legend states Communication
+    Author.
+DBLP:conf/icsoc/DuanHKD13:
+  status: not_designated
+  authors: []
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-319-06859-6_15
+  - https://page-one.springer.com/pdf/preview/10.1007/978-3-319-06859-6_15
+  note: Publisher first-page PDF preview, printed page 163, byline and footnotes inspected; no corresponding-author designation
+    is shown. Springer chapter page has no corresponding-author section.
+DBLP:conf/icsoc/HuangYFTNNC13:
+  status: not_designated
+  authors: []
+  sources:
+  - https://link.springer.com/chapter/10.1007/978-3-642-45005-1_24
+  - https://page-one.springer.com/pdf/preview/10.1007/978-3-642-45005-1_24
+  note: Publisher first-page PDF preview, printed page 343, byline and footnotes inspected; all seven author emails appear
+    without a corresponding-author designation. Springer chapter page has no corresponding-author section.
+DBLP:journals/concurrency/HuangFTQ13:
+  status: unverified
+  authors: []
+  sources:
+  - https://onlinelibrary.wiley.com/doi/10.1002/cpe.2987
+  - https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.2987
+  - https://d3ccyth396mz21.cloudfront.net/publications/bsnet-a-network-based-framework-for-service-oriented-business-ecosystem-management
+  note: Wiley full/abstract pages were inaccessible or returned 403. IBM Research page lists authors but contains no corresponding-author
+    designation.
+DBLP:conf/icws/HuangFTL13:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2013.74
+  note: DOI access failed; available title-search results did not expose a primary-paper author note.
+DBLP:conf/services/LiFXHLL13:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/SERVICES.2013.72
+  - http://ieeexplore.ieee.org/document/6655724/
+  note: DOI redirected to IEEE Xplore, which returned a JavaScript robot-verification page; primary-paper author note unavailable.
+DBLP:conf/icws/HuangFT12:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/ICWS.2012.32
+  note: Attempted DOI access; publisher page was inaccessible and no corresponding-author statement was verified.
+DBLP:conf/dasc/HuangFT11:
+  status: unverified
+  authors: []
+  sources:
+  - https://doi.org/10.1109/DASC.2011.182
+  note: Attempted DOI access; publisher page was inaccessible and no corresponding-author statement was verified.
+Manual:journals/jos/HeHLLFD26:
+  status: verified
+  authors:
+  - 黄科满
+  sources:
+  - https://doi.org/10.13328/j.cnki.jos.007658
+  - 'Local published PDF: D:/Personal/Research Achieve/1论文著作/[2026][＊][jos][机器学习模型市场的收益分配策略综述].pdf, page 1; inspected 2026-12-10.'
+  note: The published PDF explicitly names 黄科满 as 通信作者 on page 1. Chinese author names follow the original Chinese byline.
+Manual:conf/aaai/HuangYMJZ27:
+  status: verified
+  authors:
+  - Meiyun Zuo
+  sources:
+  - 'Local accepted manuscript: D:/Personal/Research Achieve/1论文著作/[2027][1][aaai][Older Adults Are Not a Monolith： Diagnosing and Mitigating Trait-Stratified Bias in Vision-Language Models].pdf, page 1; inspected 2026-12-10.'
+  - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D3,F3,G3; confirmed 2026-12-10.'
+  note: The supplied manuscript marks only Meiyun Zuo with an asterisk, defined as Corresponding author. The workbook confirms
+    acceptance at AAAI 2027; publication date, pages, DOI and public paper URL remain unspecified.
+Manual:conf/emnlp/WangHLLDP26:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - https://aclanthology.org/2026.emnlp-main.335/
+  - 'Local published PDF: D:/Personal/Research Achieve/1论文著作/[2026][10][emnlp][Finding Where the Buck Stops： An Automated Failure Attribution-Based Reflection Framework for Multi-Agent Collaboration].pdf, page 1; inspected 2026-12-10.'
+  note: The published EMNLP 2026 PDF page 1 explicitly identifies Keman Huang as the corresponding author; the proceedings header
+    gives pages 7708-7728. The author order and publication metadata agree with ACL Anthology.
