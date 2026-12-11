@@ -20,6 +20,24 @@
   url: ''
   selected: true
   preprint: false
+- id: manual-conf-aaai-zhonghd27
+  source_id: Manual:conf/aaai/ZhongHD27
+  title: 'InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis'
+  year: 2027
+  authors: Zhong, Wanle, Keman Huang, and Xiaoyong Du
+  author_list:
+  - Wanle Zhong
+  - Keman Huang
+  - Xiaoyong Du
+  corresponding_authors:
+  - Keman Huang
+  correspondence_status: verified
+  citation: 'Zhong, Wanle, Keman Huang<sup class="corresponding-author" title="Corresponding author">*</sup>, and Xiaoyong
+    Du. “InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis.” In <em>Proceedings of the
+    AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. Accepted for publication, 2027.'
+  url: ''
+  selected: true
+  preprint: false
 - id: manual-journals-itp-huangwzl26
   source_id: Manual:journals/itp/HuangWZL26
   title: 'From Fear to Act: Enhancing Older Adults’ Cybersecurity Practices by Elderly-Oriented Fear Appeal Messages Design'

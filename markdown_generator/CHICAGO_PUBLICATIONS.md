@@ -57,14 +57,14 @@ ends with an **Access link** to its DOI or publisher page.
 
 The website groups entries by descending year, with alphabetical author order
 within each year. This is a portfolio arrangement of Chicago-formatted entries.
-The homepage displays all 15 papers from `黄科满论文清单.xlsx`, sheet
-`论文发表`, rows 3–17, regardless of the representative-work flags in column K
-(reviewed December 10, 2026), plus the four published papers from 2023 and 2024
+The homepage displays all 16 papers from `黄科满论文清单.xlsx`, sheet
+`论文发表`, regardless of the representative-work flags in column K
+(updated December 11, 2026, including the accepted AAAI 2027 InquiryDx paper), plus the four published papers from 2023 and 2024
 already listed in Publications (added at the owner's request on December 11, 2026).
-The homepage therefore displays 19 papers. The generator's `SELECTED` set controls homepage
+The homepage therefore displays 20 papers. The generator's `SELECTED` set controls homepage
 membership and does not mean the workbook's representative-work designation.
 The full Publications page retains the historical bibliography and incorporates
-additions and updates from that workbook; it is not limited to its 15 paper rows.
+additions and updates from that workbook; it is not limited to its 16 paper rows.
 Selection and explicit preprint aliases are maintained in the generator. Published versions replace their
 matching preprints in these lists; works available only as preprints are labeled
 separately. Accepted papers use `pubstate = {accepted}` and are explicitly labeled

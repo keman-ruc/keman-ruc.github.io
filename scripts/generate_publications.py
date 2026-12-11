@@ -25,12 +25,13 @@ SOURCE = ROOT / "files" / "publications.bib"
 OUTPUT = ROOT / "_data" / "publications.yml"
 CORRESPONDENCE = ROOT / "files" / "corresponding_authors.yml"
 
-# Homepage papers: all 15 rows in 黄科满论文清单.xlsx,
-# 论文发表!C3:C17, regardless of column K (reviewed 2026-12-10).
+# Homepage papers: all 16 papers in 黄科满论文清单.xlsx,
+# 论文发表, regardless of column K (updated 2026-12-11).
 # Also include the four published 2023–2024 papers from Publications,
 # as requested by the site owner on 2026-12-11.
 SELECTED = {
     "Manual:conf/aaai/HuangYMJZ27",
+    "Manual:conf/aaai/ZhongHD27",
     "Manual:journals/jos/HeHLLFD26",
     "DBLP:journals/tse/WangLHD26",
     "DBLP:conf/aaai/WangHLLD26",

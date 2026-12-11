@@ -9,27 +9,23 @@ directions:
     title_zh: 大模型多智能体系统优化
     title_en: Optimizing LLM-Based Multi-Agent Systems
     summary_zh: >-
-      多个智能体如何有效分工，并在出错后真正改进？以失败归因、定向反思和按任务复杂度编排的已有工作为基础，
-      我们关注协作过程中的可靠性、效率与适应能力，让改进落到导致失败的具体环节。
+      多个智能体如何有效分工、主动补足信息，并在出错后真正改进？以失败归因、定向反思和诊断状态引导的主动取证为基础，
+      我们关注协作过程中的可靠性、效率与适应能力，让有限的交互与计算资源用于关键环节。
     summary_en: >-
-      How can multiple agents divide work effectively and learn from failures? Building on failure attribution,
-      targeted reflection, and orchestration based on task complexity, we study the reliability, efficiency,
-      and adaptability of collaboration by identifying the specific steps that need improvement.
+      How can multiple agents divide work effectively, acquire missing information, and learn from failures?
+      Building on failure attribution, targeted reflection, and diagnostic-state-guided evidence acquisition,
+      we study reliable, efficient, and adaptive collaboration that directs limited interaction and computational
+      resources to the steps that matter.
     questions:
-      - zh: 在更长的任务链和不同模型组合中，如何可靠定位关键错误步骤与责任智能体，并判断局部修正能否改善整体结果？
-        en: Across longer task sequences and different combinations of models, how can we reliably identify the decisive error and responsible agent, and determine whether a local correction improves the overall outcome?
+      - zh: 多智能体任务失败时，如何定位关键错误步骤与责任智能体，并判断定向修正能否改善整体结果、迁移到新的任务？
+        en: When a multi-agent task fails, how can we identify the decisive error and responsible agent, and determine whether a targeted correction improves the overall outcome and transfers to new tasks?
         papers:
           - Manual:conf/emnlp/WangHLLDP26
-      - zh: 何时应由单个智能体完成任务，何时需要拆分、重写或引入检查者？如何根据任务难度和计算预算动态组织协作？
-        en: When should one agent handle a task, and when are decomposition, rewriting, or additional checking needed? How can collaboration adapt to task difficulty and computational budgets?
+      - zh: 信息不完整时，如何根据当前假设、证据缺口和新发现，决定下一步询问什么、何时调用协作专家，在有限交互和计算预算内提高任务效果？
+        en: Under incomplete information, how can current hypotheses, evidence gaps, and new findings guide what to ask next and when to consult specialist agents, improving task outcomes within limited interaction and computational budgets?
         papers:
+          - Manual:conf/aaai/ZhongHD27
           - DBLP:conf/aaai/ZhongHD26
-          - Manual:conf/emnlp/WangHLLDP26
-      - zh: 当反馈不完整或不可靠时，如何判断一次反思是否带来了可迁移的改进，而不是仅适应当前任务的表面表现？
-        en: When feedback is incomplete or unreliable, how can we determine whether reflection produces transferable improvement rather than better performance only on the current task?
-        papers:
-          - Manual:conf/emnlp/WangHLLDP26
-          - DBLP:conf/kdd/LiFJLLHD26
 
   - id: agent-data-security
     title_zh: 智能体数据安全
@@ -47,15 +43,10 @@ directions:
         en: When agents receive external content or delegate work, how can we identify hidden risks of unauthorized actions and data leakage, and trace their origins and propagation through the workflow?
         papers:
           - DBLP:conf/aaai/WangHLLD26
-      - zh: 如何把自然语言中的主体、数据、允许操作和使用条件准确转换为权限规则，并发现规则之间的遗漏、冲突与过度授权？
-        en: How can we faithfully translate natural-language descriptions of actors, data, permitted actions, and conditions of use into policies, while detecting omissions, conflicts, and excessive permissions?
+      - zh: 如何将自然语言的数据使用要求转化为无遗漏、无冲突的权限规则，并在任务或授权变化时检查、撤销和审计权限，持续落实最小权限？
+        en: How can natural-language data-use requirements become permission rules without omissions or conflicts, with permissions checked, revoked, and audited as tasks or authorizations change to maintain least privilege?
         papers:
           - DBLP:conf/aaai/ZhongHD26
-      - zh: 当任务、数据用途或授权发生变化时，如何在多个智能体之间持续落实最小权限，并在执行过程中检查、撤销与审计授权？
-        en: As tasks, data uses, or authorizations change, how can least privilege be maintained across agents, with permissions checked, revoked, and audited during execution?
-        papers:
-          - DBLP:conf/aaai/ZhongHD26
-          - DBLP:conf/aaai/WangHLLD26
 
   - id: agent-behavior
     title_zh: 智能体行为
@@ -69,20 +60,41 @@ directions:
       mechanism consistency, behavioral change under feedback, and differences across groups. Prior work on human-AI
       co-learning also provides a methodological foundation for studying longer-term human-agent interaction.
     questions:
-      - zh: 当激励、信息相关性或环境参数改变时，智能体的选择是否仍符合机制逻辑？如何区分结果碰巧正确与稳定的机制理解？
-        en: When incentives, information correlations, or environmental parameters change, do agents' choices remain consistent with the underlying mechanism? How can we distinguish accidentally correct outcomes from robust mechanism understanding?
+      - zh: 当激励、信息相关性或环境参数改变时，如何判断智能体真正理解了机制，而非碰巧得到正确结果，并检验这种理解能否稳定迁移？
+        en: When incentives, information correlations, or environmental parameters change, how can we distinguish genuine mechanism understanding from accidentally correct outcomes and test whether that understanding transfers reliably?
         papers:
           - DBLP:conf/kdd/LiFJLLHD26
-      - zh: 长期人—智能体互动中，怎样的反馈和任务分工能够促进双方学习？如何衡量合作结束后的独立能力变化及不同人群之间的差异？
-        en: In longer-term human-agent interaction, which feedback and task arrangements support learning on both sides? How can we measure changes in independent performance after collaboration and differences across participant groups?
+      - zh: 面向不同能力与特征的用户，怎样设计反馈和任务分工，既促进人—智能体协作后的独立能力提升，又避免对用户的过度保护与能力低估？
+        en: For users with different abilities and characteristics, how can feedback and task allocation improve independent performance after human-agent collaboration while avoiding over-protection and capability underestimation?
         papers:
           - Manual:journals/gdn/LuYHYZ25
-      - zh: 在具有群体差异的决策场景中，如何发现智能体的过度保护或能力低估，并让行为干预适应不同任务及文本、图像信息？
-        en: In decision settings involving heterogeneous groups, how can we detect over-protection or capability underestimation, and adapt interventions to different tasks and textual or visual information?
-        papers:
           - Manual:conf/aaai/HuangYMJZ27
 
 projects:
+  - id: inquirydx
+    direction: multi-agent-optimization
+    title_zh: InquiryDx：诊断状态引导的主动证据获取
+    title_en: InquiryDx — Diagnostic-State-Guided Active Evidence Acquisition
+    summary_zh: >-
+      在信息不完整的诊断任务中，智能体不仅需要解释已有证据，还要决定下一步询问什么。
+      InquiryDx 将经过监督微调和多轮强化学习训练的问询智能体，与能够审查新增证据、修正诊断假设的多学科诊断团队连接起来，
+      让诊断状态持续引导后续取证。
+    summary_en: >-
+      Under incomplete information, an agent must not only interpret available evidence but also decide what to ask next.
+      InquiryDx connects an inquiry agent trained through supervised fine-tuning and multi-turn reinforcement learning
+      with a multidisciplinary diagnostic team that audits new evidence and revises diagnostic hypotheses, allowing
+      the evolving diagnostic state to guide subsequent evidence acquisition.
+    contribution_zh: >-
+      在三个病例集合构建的模拟患者环境中，同时评估诊断质量、问题数量和推理成本，并通过消融实验及固定诊断后端的证据重放，
+      分析问询策略与跨轮诊断反馈的贡献。该论文已被 AAAI 2027 录用，为信息不完整条件下的智能体协作、主动取证和效率优化提供实验依据。
+    contribution_en: >-
+      Using case-record-conditioned patient simulations built from three collections, the study evaluates diagnostic
+      quality, question counts, and inference cost. Ablations and evidence replay with frozen diagnostic backends examine
+      the contributions of the inquiry policy and cross-round diagnostic feedback. Accepted at AAAI 2027, this work
+      provides evidence for agent collaboration, active evidence acquisition, and efficiency optimization under incomplete information.
+    papers:
+      - Manual:conf/aaai/ZhongHD27
+
   - id: doctor
     direction: multi-agent-optimization
     title_zh: DoCtOR：定位失败，开展定向反思

@@ -9,7 +9,7 @@ translation_en: /en/projects/
 description: "Selected research on multi-agent system optimization, agent data security, and agent behavior."
 ---
 
-These projects introduce representative work across our three research directions, with links to the associated publications. We study experimentally testable questions about collaboration failures, data permissions, decision mechanisms, and behavioral biases to support reliable agent applications.
+These projects introduce representative work across our three research directions, with links to the associated publications. We study experimentally testable questions about active evidence acquisition, collaboration failures, data permissions, decision mechanisms, and behavioral biases to support reliable agent applications.
 
 {% include research-projects.html %}
 

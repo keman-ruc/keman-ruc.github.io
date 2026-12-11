@@ -614,6 +614,15 @@ Manual:conf/aaai/HuangYMJZ27:
   - 'User-provided workbook: D:/Personal/Research Achieve/1论文著作/黄科满论文清单.xlsx, 论文发表!D3,F3,G3; confirmed 2026-12-10.'
   note: The supplied manuscript marks only Meiyun Zuo with an asterisk, defined as Corresponding author. The workbook confirms
     acceptance at AAAI 2027; publication date, pages, DOI and public paper URL remain unspecified.
+Manual:conf/aaai/ZhongHD27:
+  status: verified
+  authors:
+  - Keman Huang
+  sources:
+  - 'Local accepted manuscript: D:/Personal/Research Achieve/1论文著作/[2027][2][aaai][InquiryDx： Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis].pdf, page 1; inspected 2026-12-11.'
+  note: The supplied manuscript explicitly marks Keman Huang as Corresponding author on page 1 and confirms the title and author order.
+    Acceptance at AAAI 2027 follows the owner-supplied accepted-manuscript context; the PDF carries the 2027 AAAI copyright notice.
+    Publication date, proceedings pages, DOI and a public paper URL remain unspecified.
 Manual:conf/emnlp/WangHLLDP26:
   status: verified
   authors:
