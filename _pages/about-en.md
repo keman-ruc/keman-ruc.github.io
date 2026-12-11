@@ -6,7 +6,7 @@ locale: en_US
 author_profile: true
 translation_zh: /
 translation_en: /en/
-description: "Keman Huang, Associate Professor at Renmin University of China. Research on LLM multi-agent systems, agent data security, and agent behavior. Vacation research internship applications are welcome year-round."
+description: "Keman Huang, Associate Professor at Renmin University of China. Research on LLM-based multi-agent systems in the context of cross-domain data governance, with healthcare as the primary application domain. Research internship applications are welcome year-round."
 redirect_from:
   - /en/about/
 ---
@@ -19,7 +19,7 @@ Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 
 **Graduate Supervision**: Master's and doctoral supervisor in Computer Science and Information System; master's supervisor in Management Science and Engineering.
 
-My research focuses on **LLM-based multi-agent system optimization, agent data security, and agent behavior**. Through system building, experimental evaluation, and behavioral research, I study how agents can collaborate efficiently and reliably, how to identify risks in data use and control access permissions, and how tasks, environments, and human feedback shape agents' decisions and behavior.
+My research focuses on **LLM-based multi-agent systems in the context of cross-domain data governance**, with **healthcare as the primary application domain**. I study how health data can be shared and used across organizations, information systems, and service contexts, focusing on multi-agent collaboration, data security and permission control, and agent decision-making and human-agent interaction. Through system building, experimental evaluation, and behavioral research, I explore how agents can collaborate reliably within defined authorization and accountability boundaries when data sources are distributed and rules for data use differ, to support health services and assist decision-making.
 
 <div class="profile-actions">
   <a class="profile-action" href="#students">Research opportunities</a>
@@ -28,7 +28,7 @@ My research focuses on **LLM-based multi-agent system optimization, agent data s
 
 ## Research Directions and Questions
 
-These questions connect our existing research with directions we aim to explore. Relevant publications are listed beneath each question.
+We explore the following questions about cross-domain data governance in healthcare. The publications beneath each question provide methodological and evaluation foundations; the selected project descriptions explain their specific settings and scope of evidence.
 
 {% include research-directions.html %}
 
