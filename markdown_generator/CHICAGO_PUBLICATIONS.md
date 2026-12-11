@@ -1,8 +1,15 @@
 # Maintaining the publication lists
 
-The homepage and `/publications/` share `_data/publications.yml` and the
+The Chinese homepage `/`, English homepage `/en/`, and `/publications/` share `_data/publications.yml` and the
 `publication-list.html` / `publication-citation.html` includes. The existing
 `_publications/` detail pages and their URLs remain available.
+
+The two homepage biographies are maintained in `_pages/about.md` and
+`_pages/about-en.md`; update both when personal information changes. Both use the
+same homepage paper selection, author order, correspondence metadata, and links.
+Publication titles remain in their original language. The `lang` front matter
+controls the language of correspondence notes; language navigation and alternate
+links connect the two homepages.
 
 ## Update the bibliography
 
@@ -39,7 +46,9 @@ The website groups entries by descending year, with alphabetical author order
 within each year. This is a portfolio arrangement of Chicago-formatted entries.
 The homepage displays all 15 papers from `黄科满论文清单.xlsx`, sheet
 `论文发表`, rows 3–17, regardless of the representative-work flags in column K
-(reviewed December 10, 2026). The generator's `SELECTED` set controls homepage
+(reviewed December 10, 2026), plus the four published papers from 2023 and 2024
+already listed in Publications (added at the owner's request on December 11, 2026).
+The homepage therefore displays 19 papers. The generator's `SELECTED` set controls homepage
 membership and does not mean the workbook's representative-work designation.
 The full Publications page retains the historical bibliography and incorporates
 additions and updates from that workbook; it is not limited to its 15 paper rows.

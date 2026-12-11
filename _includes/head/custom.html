@@ -2,6 +2,12 @@
 
 <!-- start custom head snippets -->
 
+{% if page.translation_zh and page.translation_en %}
+<link rel="alternate" hreflang="zh" href="{{ page.translation_zh | absolute_url }}"/>
+<link rel="alternate" hreflang="en" href="{{ page.translation_en | absolute_url }}"/>
+<link rel="alternate" hreflang="x-default" href="{{ page.translation_zh | absolute_url }}"/>
+{% endif %}
+
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 

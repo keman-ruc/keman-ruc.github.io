@@ -2,7 +2,7 @@
   {{ include.publication.citation }}
   {% if include.publication.correspondence_status != "verified" %}
     <span class="publication-correspondence-note">
-      {% if page.permalink == "/" %}
+      {% if page.lang == "zh" %}
         {% if include.publication.correspondence_status == "not_designated" %}(原文未标注通讯作者){% else %}(通讯作者待核实){% endif %}
       {% else %}
         {% if include.publication.correspondence_status == "not_designated" %}(Corresponding author not specified){% else %}(Corresponding author unverified){% endif %}

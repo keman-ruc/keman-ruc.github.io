@@ -1,6 +1,10 @@
 ---
 permalink: /
-title: "About Me"
+title: "关于我"
+lang: zh
+locale: zh_CN
+translation_zh: /
+translation_en: /en/
 author_profile: true
 redirect_from:
   - /about/
@@ -14,6 +18,8 @@ redirect_from:
 
 中国人民大学信息学院  
 Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
+
+**研究生指导**：电子信息专业硕士生导师、博士生导师；管理科学与工程硕士生导师。
 
 ## 学术身份
 

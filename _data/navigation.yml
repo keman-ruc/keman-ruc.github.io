@@ -11,6 +11,14 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "中文"
+    url: /
+    lang: zh
+
+  - title: "English"
+    url: /en/
+    lang: en
+
   # - title: "Talks"
   #   url: /talks/    
 

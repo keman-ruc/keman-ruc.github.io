@@ -30,11 +30,12 @@
   - Xiaoqing Wang
   - Jilei Zhou
   - Bin Liang
-  corresponding_authors: []
-  correspondence_status: unverified
-  citation: 'Huang, Keman, Xiaoqing Wang, Jilei Zhou, and Bin Liang. “From Fear to Act: Enhancing Older Adults’ Cybersecurity
-    Practices by Elderly-Oriented Fear Appeal Messages Design.” <em>Information Technology &amp; People</em> 39, no. 4 (2026):
-    1626–52.'
+  corresponding_authors:
+  - Jilei Zhou
+  correspondence_status: verified
+  citation: 'Huang, Keman, Xiaoqing Wang, Jilei Zhou<sup class="corresponding-author" title="Corresponding author">*</sup>,
+    and Bin Liang. “From Fear to Act: Enhancing Older Adults’ Cybersecurity Practices by Elderly-Oriented Fear Appeal Messages
+    Design.” <em>Information Technology &amp; People</em> 39, no. 4 (2026): 1626–52.'
   url: https://doi.org/10.1108/ITP-04-2024-0548
   selected: true
   preprint: false
@@ -320,7 +321,7 @@
     Stuart E. Madnick. “The Evolution of Global Cybersecurity Norms in the Digital Age: A Longitudinal Study of the Cybersecurity
     Norm Development Process.” <em>Information Security Journal: A Global Perspective</em> 33, no. 3 (2024): 204–25.'
   url: https://doi.org/10.1080/19393555.2023.2201482
-  selected: false
+  selected: true
   preprint: false
 - id: dblp-conf-icws-wangl0h024
   source_id: DBLP:conf/icws/WangL0H024
@@ -338,7 +339,7 @@
   citation: Wang, Puwei, Ruiheng Liu, Bo Liu, Keman Huang, and Xiaoyong Du. “Mitigating the Data Communication Overhead in
     Microservice-Based Data-Intensive Systems.” In <em>IEEE International Conference on Web Services</em>, 1103–5. IEEE, 2024.
   url: https://doi.org/10.1109/ICWS62655.2024.00130
-  selected: false
+  selected: true
   preprint: false
 - id: dblp-journals-corr-abs-2403-17674
   source_id: DBLP:journals/corr/abs-2403-17674
@@ -374,7 +375,7 @@
   citation: Huang, Keman<sup class="corresponding-author" title="Corresponding author">*</sup>, Xiaoqing Wang, William Wei,
     and Stuart Madnick. “The Devastating Business Impacts of a Cyber Breach.” <em>Harvard Business Review</em>, May 4, 2023.
   url: https://hbr.org/2023/05/the-devastating-business-impacts-of-a-cyber-breach
-  selected: false
+  selected: true
   preprint: false
 - id: manual-journals-cee-zhangxyh23
   source_id: Manual:journals/cee/ZhangXYH23
@@ -393,7 +394,7 @@
     “Public Discourses and Government Interventions behind China’s Ambitious Carbon Neutrality Goal.” <em>Communications Earth
     &amp; Environment</em> 4 (2023): 437.'
   url: https://doi.org/10.1038/s43247-023-01101-z
-  selected: false
+  selected: true
   preprint: false
 - id: dblp-journals-pacmhci-huangzc22
   source_id: DBLP:journals/pacmhci/HuangZC22

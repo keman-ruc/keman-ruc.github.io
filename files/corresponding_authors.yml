@@ -1,13 +1,15 @@
 # Corresponding-author evidence for the shared publication lists.
 # Names must match files/publications.bib; unverified records never receive a star.
 Manual:journals/itp/HuangWZL26:
-  status: unverified
-  authors: []
+  status: verified
+  authors:
+  - Jilei Zhou
   sources:
   - https://www.emerald.com/itp/article-abstract/39/4/1626/1276043/From-fear-to-act-enhancing-older-adults?redirectedFrom=fulltext
-  note: Publisher Author & Article Information singles out Jilei Zhou with the statement Jilei Zhou can be contacted at, but
-    accessible article text has no explicit Corresponding author label. Identity left unverified pending footnote or metadata
-    corroboration.
+  note: The website owner explicitly confirmed Jilei Zhou as the corresponding author on 2026-12-11.
+    The publisher Author & Article Information also singles out Jilei Zhou with the statement Jilei Zhou can be contacted at;
+    accessible article text did not show an explicit Corresponding author label during the earlier check.
+    This designation is based on the author's confirmation, not a newly verified publisher footnote.
 DBLP:conf/kdd/LiFJLLHD26:
   status: verified
   authors:

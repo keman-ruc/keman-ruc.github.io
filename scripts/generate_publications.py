@@ -27,6 +27,8 @@ CORRESPONDENCE = ROOT / "files" / "corresponding_authors.yml"
 
 # Homepage papers: all 15 rows in 黄科满论文清单.xlsx,
 # 论文发表!C3:C17, regardless of column K (reviewed 2026-12-10).
+# Also include the four published 2023–2024 papers from Publications,
+# as requested by the site owner on 2026-12-11.
 SELECTED = {
     "Manual:conf/aaai/HuangYMJZ27",
     "Manual:journals/jos/HeHLLFD26",
@@ -40,6 +42,10 @@ SELECTED = {
     "Manual:journals/gdn/LuYHYZ25",
     "DBLP:journals/compsec/WangTHL25",
     "DBLP:journals/jwe/YanHS25",
+    "DBLP:journals/isjgp/MadnickHM24",
+    "DBLP:conf/icws/WangL0H024",
+    "Manual:hbr/HuangWWM23",
+    "Manual:journals/cee/ZhangXYH23",
     "DBLP:journals/pacmhci/HuangZC22",
     "Manual:sloan/PearlsonHuang2022",
     "DBLP:journals/concurrency/WangFHC21",
