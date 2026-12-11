@@ -6,10 +6,10 @@ locale: en_US
 author_profile: true
 translation_zh: /projects/
 translation_en: /en/projects/
-description: "Selected work supporting research on LLM-based multi-agent systems for cross-domain data governance, with healthcare as the primary application domain."
+description: "Selected research on multi-agent system optimization, agent data security, and agent behavior."
 ---
 
-Our research examines LLM-based multi-agent systems in the context of cross-domain data governance, with healthcare as the primary application domain. We study reliable collaboration when data are distributed and authorization conditions differ. The work below provides methodological and evaluation foundations through active evidence acquisition, failure attribution, data-use policies, decision mechanisms, and behavioral biases. Each project description retains its actual research setting and scope of evidence.
+These projects introduce representative work across our three research directions, with links to the associated publications. We study experimentally testable questions about active evidence acquisition, collaboration failures, data permissions, decision mechanisms, and behavioral biases to support reliable agent applications.
 
 {% include research-projects.html %}
 

@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Keman Huang"
 title_separator          : "-"
 name                     : &name "Keman Huang"
-description              : &description "Keman Huang | Cross-Domain Data Governance, Healthcare, and LLM-Based Multi-Agent Systems"
+description              : &description "Keman Huang | Multi-Agent Systems, Agent Data Security, and Agent Behavior"
 url                      : https://keman-ruc.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "keman-huang.png"
   name             : "Keman Huang"
   pronouns         : # example: "she/her"  
-  bio              : "Associate Professor | Cross-Domain Data Governance · Healthcare · LLM Multi-Agent Systems"
+  bio              : "Associate Professor | Multi-Agent Systems & Security | RUC"
   location         : "Beijing, China"
   employer         : "Renmin University of China"
   uri              : # URL

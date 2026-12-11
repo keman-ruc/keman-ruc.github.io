@@ -9,20 +9,20 @@ directions:
     title_zh: 大模型多智能体系统优化
     title_en: Optimizing LLM-Based Multi-Agent Systems
     summary_zh: >-
-      面向跨机构、跨系统的医疗数据协作，研究大模型多智能体如何在数据不完整、来源异构和使用权限受限的条件下组织取证与协作推理。
-      已有的失败归因、定向反思和诊断状态引导的主动取证工作，为提高协作可靠性与效率提供方法基础。
+      多个智能体如何有效分工、主动补足信息，并在出错后真正改进？以失败归因、定向反思和诊断状态引导的主动取证为基础，
+      我们关注协作过程中的可靠性、效率与适应能力，让有限的交互与计算资源用于关键环节。
     summary_en: >-
-      For healthcare data collaboration across organizations and systems, we study how LLM-based agents can acquire
-      evidence and reason together when data are incomplete, sources are heterogeneous, and permissions are limited.
-      Prior work on failure attribution, targeted reflection, and diagnostic-state-guided evidence acquisition provides
-      methodological foundations for improving reliability and efficiency.
+      How can multiple agents divide work effectively, acquire missing information, and learn from failures?
+      Building on failure attribution, targeted reflection, and diagnostic-state-guided evidence acquisition,
+      we study reliable, efficient, and adaptive collaboration that directs limited interaction and computational
+      resources to the steps that matter.
     questions:
-      - zh: 跨机构健康服务任务中，如何结合数据来源和智能体协作轨迹，定位信息缺失或推理错误导致的失败，并验证定向修正能否改善整体结果？
-        en: In health-service tasks spanning organizations, how can data provenance and agent interaction traces help locate failures caused by missing information or reasoning errors, and establish whether targeted corrections improve the overall outcome?
+      - zh: 多智能体任务失败时，如何定位关键错误步骤与责任智能体，并判断定向修正能否改善整体结果、迁移到新的任务？
+        en: When a multi-agent task fails, how can we identify the decisive error and responsible agent, and determine whether a targeted correction improves the overall outcome and transfers to new tasks?
         papers:
           - Manual:conf/emnlp/WangHLLDP26
-      - zh: 在诊断辅助任务中，如何依据当前假设与证据缺口，在授权的数据范围内决定下一步询问什么、何时调用专科智能体，在有限交互和计算预算内提高推理质量？
-        en: In diagnostic support, how can current hypotheses and evidence gaps guide what to ask next and when to consult specialist agents, using authorized data to improve reasoning quality within limited interaction and computational budgets?
+      - zh: 信息不完整时，如何根据当前假设、证据缺口和新发现，决定下一步询问什么、何时调用协作专家，在有限交互和计算预算内提高任务效果？
+        en: Under incomplete information, how can current hypotheses, evidence gaps, and new findings guide what to ask next and when to consult specialist agents, improving task outcomes within limited interaction and computational budgets?
         papers:
           - Manual:conf/aaai/ZhongHD27
 
@@ -30,20 +30,20 @@ directions:
     title_zh: 智能体数据安全
     title_en: Data Security for Agents
     summary_zh: >-
-      重点关注医疗健康数据跨机构、跨用途使用中的风险识别与权限管控：识别多智能体协作链中的危险行为，将数据使用目的与授权条件转化为可检查的权限约束。
-      以已有的隐含恶意行为分析和自然语言授权策略生成工作为基础，进一步探索医疗数据访问、传递与使用过程中的动态管控。
+      重点关注风险识别与权限管控：识别协作链中的危险行为，并把数据使用要求转化为可检查的规则。
+      已有研究分析多智能体软件开发中的隐含恶意行为，以及自然语言授权规则的自动生成；在此基础上，进一步探索面向智能体实际操作的权限约束。
     summary_en: >-
-      We focus on identifying risks and controlling permissions when health data are used across organizations and
-      purposes: detecting harmful behavior in multi-agent workflows and translating intended uses and authorization
-      conditions into verifiable permission constraints. Prior work on hidden malicious behavior and policy generation
-      from natural language provides foundations for studying dynamic controls over health-data access, transfer, and use.
+      We focus on risk identification and permission control: detecting harmful behavior in collaborative workflows
+      and translating data-use requirements into rules that can be checked. Existing work examines hidden malicious
+      behavior in multi-agent software development and the generation of authorization policies from natural language.
+      This provides a basis for further research on permission constraints for agents' actions.
     questions:
-      - zh: 多智能体跨机构查询、传递和汇总医疗健康数据时，如何识别外部输入和任务委托引入的越权、超范围使用与数据外泄风险，并追踪风险来源及传播路径？
-        en: When agents query, transfer, and aggregate health data across organizations, how can we detect risks of unauthorized access, use beyond the authorized scope, and data leakage introduced by external inputs or task delegation, and trace their origins and propagation?
+      - zh: 智能体接收外部内容或转交任务时，如何识别隐含的越权和数据外泄风险，并追踪风险在协作链中的来源与传播？
+        en: When agents receive external content or delegate work, how can we identify hidden risks of unauthorized actions and data leakage, and trace their origins and propagation through the workflow?
         papers:
           - DBLP:conf/aaai/WangHLLD26
-      - zh: 如何将不同医疗机构的数据使用目的、授权条件和角色职责转换为可执行的权限规则，并在任务转交或用途变化时持续落实最小权限、授权撤销与审计追踪？
-        en: How can data-use purposes, authorization conditions, and role responsibilities across healthcare organizations become enforceable permission rules, with least privilege, revocation, and audit trails maintained as tasks are delegated or purposes change?
+      - zh: 如何将自然语言的数据使用要求转化为无遗漏、无冲突的权限规则，并在任务或授权变化时检查、撤销和审计权限，持续落实最小权限？
+        en: How can natural-language data-use requirements become permission rules without omissions or conflicts, with permissions checked, revoked, and audited as tasks or authorizations change to maintain least privilege?
         papers:
           - DBLP:conf/aaai/ZhongHD26
 
@@ -51,20 +51,20 @@ directions:
     title_zh: 智能体行为
     title_en: Agent Behavior
     summary_zh: >-
-      以医疗健康数据协作为场景，关注数据共享激励、可获取信息与授权边界如何影响智能体决策，以及医务人员和不同人群与智能体的互动。
-      以数据外部性机制评测、人机共学和老年群体偏差研究为基础，探索跨域数据治理中的行为机制、协作效果与群体差异。
+      当大模型参与决策和交互时，它依据什么行动，又会怎样影响人和其他参与者？我们结合可计算机制、模型评测和行为实验，
+      研究决策的机制一致性、反馈下的行为变化与群体差异。已有的人机共学研究也为进一步探索人—智能体长期互动提供方法基础。
     summary_en: >-
-      In healthcare data collaboration, we study how sharing incentives, available information, and authorization
-      boundaries shape agent decisions, alongside interaction with healthcare professionals and different user groups.
-      Work on data-externality mechanisms, human-AI co-learning, and bias affecting older adults provides foundations
-      for exploring behavioral mechanisms, collaboration outcomes, and group differences in cross-domain data governance.
+      When language models make decisions and interact, what drives their actions, and how do those actions affect people
+      and other participants? We combine computable mechanisms, model evaluation, and behavioral experiments to study
+      mechanism consistency, behavioral change under feedback, and differences across groups. Prior work on human-AI
+      co-learning also provides a methodological foundation for studying longer-term human-agent interaction.
     questions:
-      - zh: 在跨机构医疗数据协作中，当共享激励、数据相关性和可用信息变化时，如何检验智能体是否理解数据使用的收益与外部性，并做出稳定、符合机制逻辑的选择？
-        en: In healthcare data collaboration across organizations, how can we test whether agents understand the benefits and externalities of data use and make stable, mechanism-consistent choices as sharing incentives, data correlations, and available information change?
+      - zh: 当激励、信息相关性或环境参数改变时，如何判断智能体真正理解了机制，而非碰巧得到正确结果，并检验这种理解能否稳定迁移？
+        en: When incentives, information correlations, or environmental parameters change, how can we distinguish genuine mechanism understanding from accidentally correct outcomes and test whether that understanding transfers reliably?
         papers:
           - DBLP:conf/kdd/LiFJLLHD26
-      - zh: 面向医务人员及不同能力、健康需求的用户，如何设计反馈与任务分工，促进人—智能体协作后的独立能力提升，并避免对特定人群的过度保护或能力低估？
-        en: For healthcare professionals and users with different abilities and health needs, how can feedback and task allocation improve independent performance after human-agent collaboration while avoiding over-protection or capability underestimation affecting particular groups?
+      - zh: 面向不同能力与特征的用户，怎样设计反馈和任务分工，既促进人—智能体协作后的独立能力提升，又避免对用户的过度保护与能力低估？
+        en: For users with different abilities and characteristics, how can feedback and task allocation improve independent performance after human-agent collaboration while avoiding over-protection and capability underestimation?
         papers:
           - Manual:journals/gdn/LuYHYZ25
           - Manual:conf/aaai/HuangYMJZ27
