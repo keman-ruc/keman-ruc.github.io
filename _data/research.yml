@@ -25,7 +25,6 @@ directions:
         en: Under incomplete information, how can current hypotheses, evidence gaps, and new findings guide what to ask next and when to consult specialist agents, improving task outcomes within limited interaction and computational budgets?
         papers:
           - Manual:conf/aaai/ZhongHD27
-          - DBLP:conf/aaai/ZhongHD26
 
   - id: agent-data-security
     title_zh: 智能体数据安全
