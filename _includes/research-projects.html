@@ -1,0 +1,16 @@
+<div class="research-projects">
+{%- for direction in site.data.research.directions -%}
+  <section class="project-group" id="{{ direction.id }}">
+    <h2>{%- if page.lang == 'zh' -%}{{ direction.title_zh }}{%- else -%}{{ direction.title_en }}{%- endif -%}</h2>
+    {%- assign direction_projects = site.data.research.projects | where: 'direction', direction.id -%}
+    {%- for project in direction_projects -%}
+    <article class="research-project" id="project-{{ project.id }}">
+      <h3>{%- if page.lang == 'zh' -%}{{ project.title_zh }}{%- else -%}{{ project.title_en }}{%- endif -%}</h3>
+      <p>{%- if page.lang == 'zh' -%}{{ project.summary_zh }}{%- else -%}{{ project.summary_en }}{%- endif -%}</p>
+      <p class="project-contribution"><strong>{%- if page.lang == 'zh' -%}已有工作：{%- else -%}Our work: {%- endif -%}</strong>&nbsp;{%- if page.lang == 'zh' -%}{{ project.contribution_zh }}{%- else -%}{{ project.contribution_en }}{%- endif -%}</p>
+      {%- include research-paper-links.html papers=project.papers -%}
+    </article>
+    {%- endfor -%}
+  </section>
+{%- endfor -%}
+</div>

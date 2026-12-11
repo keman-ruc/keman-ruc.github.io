@@ -75,3 +75,78 @@
   margin-left: 0.08em;
   font-weight: 700;
 }
+
+/* Personal portrait and shared bilingual research sections. */
+.author__avatar img {
+  border-radius: 12px;
+  padding: 0;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.profile-action {
+  display: inline-block;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--global-link-color);
+  border-radius: 5px;
+  font-size: 0.9em;
+  text-decoration: none;
+}
+
+.research-direction {
+  border-top: 1px solid var(--global-border-color);
+  margin: 1.75rem 0;
+  padding-top: 0.25rem;
+
+  h3 { line-height: 1.4; }
+  .direction-number { color: var(--global-link-color); margin-right: 0.35em; }
+}
+
+.research-questions {
+  padding-left: 1.35em;
+
+  > li { margin-bottom: 1.2rem; }
+  .research-question { margin-bottom: 0.35rem; font-weight: 600; }
+}
+
+.page__content .research-paper-links {
+  margin-top: 0.35rem;
+  padding-left: 1.15em;
+  font-size: 0.85em;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+
+  li { margin-bottom: 0.4em; }
+}
+
+.research-paper-year { white-space: nowrap; margin-left: 0.3em; }
+
+.student-invitation {
+  margin: 2rem 0;
+  padding: 1.25rem;
+  border: 1px solid var(--global-border-color);
+  border-left: 4px solid var(--global-link-color);
+  border-radius: 5px;
+
+  h2 { margin-top: 0; }
+  p:last-child { margin-bottom: 0; }
+}
+
+.research-project {
+  margin: 1.25rem 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 7px;
+
+  h3 { margin-top: 0; line-height: 1.4; }
+  p { margin-bottom: 0.75rem; }
+}
+
+.research-direction, .project-group, .research-project, #students {
+  scroll-margin-top: 6rem;
+}

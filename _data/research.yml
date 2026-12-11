@@ -1,0 +1,213 @@
+# Research themes and representative paper-based projects, reviewed 2026-12-11.
+# Evidence: abstracts and opening pages of the locally supplied original papers.
+# Questions describe future research; projects summarize completed paper-level work.
+# These projects are not claims about grants, recruitment, or available resources.
+# Paper references use the exact source_id values in _data/publications.yml.
+
+directions:
+  - id: multi-agent-optimization
+    title_zh: 大模型多智能体系统优化
+    title_en: Optimizing LLM-Based Multi-Agent Systems
+    summary_zh: >-
+      多个智能体如何有效分工，并在出错后真正改进？以失败归因、定向反思和按任务复杂度编排的已有工作为基础，
+      我们关注协作过程中的可靠性、效率与适应能力，让改进落到导致失败的具体环节。
+    summary_en: >-
+      How can multiple agents divide work effectively and learn from failures? Building on failure attribution,
+      targeted reflection, and orchestration based on task complexity, we study the reliability, efficiency,
+      and adaptability of collaboration by identifying the specific steps that need improvement.
+    questions:
+      - zh: 在更长的任务链和不同模型组合中，如何可靠定位关键错误步骤与责任智能体，并判断局部修正能否改善整体结果？
+        en: Across longer task sequences and different combinations of models, how can we reliably identify the decisive error and responsible agent, and determine whether a local correction improves the overall outcome?
+        papers:
+          - Manual:conf/emnlp/WangHLLDP26
+      - zh: 何时应由单个智能体完成任务，何时需要拆分、重写或引入检查者？如何根据任务难度和计算预算动态组织协作？
+        en: When should one agent handle a task, and when are decomposition, rewriting, or additional checking needed? How can collaboration adapt to task difficulty and computational budgets?
+        papers:
+          - DBLP:conf/aaai/ZhongHD26
+          - Manual:conf/emnlp/WangHLLDP26
+      - zh: 当反馈不完整或不可靠时，如何判断一次反思是否带来了可迁移的改进，而不是仅适应当前任务的表面表现？
+        en: When feedback is incomplete or unreliable, how can we determine whether reflection produces transferable improvement rather than better performance only on the current task?
+        papers:
+          - Manual:conf/emnlp/WangHLLDP26
+          - DBLP:conf/kdd/LiFJLLHD26
+
+  - id: agent-data-security
+    title_zh: 智能体数据安全
+    title_en: Data Security for Agents
+    summary_zh: >-
+      重点关注风险识别与权限管控：识别协作链中的危险行为，并把数据使用要求转化为可检查的规则。
+      已有研究分析多智能体软件开发中的隐含恶意行为，以及自然语言授权规则的自动生成；在此基础上，进一步探索面向智能体实际操作的权限约束。
+    summary_en: >-
+      We focus on risk identification and permission control: detecting harmful behavior in collaborative workflows
+      and translating data-use requirements into rules that can be checked. Existing work examines hidden malicious
+      behavior in multi-agent software development and the generation of authorization policies from natural language.
+      This provides a basis for further research on permission constraints for agents' actions.
+    questions:
+      - zh: 智能体接收外部内容或转交任务时，如何识别隐含的越权和数据外泄风险，并追踪风险在协作链中的来源与传播？
+        en: When agents receive external content or delegate work, how can we identify hidden risks of unauthorized actions and data leakage, and trace their origins and propagation through the workflow?
+        papers:
+          - DBLP:conf/aaai/WangHLLD26
+      - zh: 如何把自然语言中的主体、数据、允许操作和使用条件准确转换为权限规则，并发现规则之间的遗漏、冲突与过度授权？
+        en: How can we faithfully translate natural-language descriptions of actors, data, permitted actions, and conditions of use into policies, while detecting omissions, conflicts, and excessive permissions?
+        papers:
+          - DBLP:conf/aaai/ZhongHD26
+      - zh: 当任务、数据用途或授权发生变化时，如何在多个智能体之间持续落实最小权限，并在执行过程中检查、撤销与审计授权？
+        en: As tasks, data uses, or authorizations change, how can least privilege be maintained across agents, with permissions checked, revoked, and audited during execution?
+        papers:
+          - DBLP:conf/aaai/ZhongHD26
+          - DBLP:conf/aaai/WangHLLD26
+
+  - id: agent-behavior
+    title_zh: 智能体行为
+    title_en: Agent Behavior
+    summary_zh: >-
+      当大模型参与决策和交互时，它依据什么行动，又会怎样影响人和其他参与者？我们结合可计算机制、模型评测和行为实验，
+      研究决策的机制一致性、反馈下的行为变化与群体差异。已有的人机共学研究也为进一步探索人—智能体长期互动提供方法基础。
+    summary_en: >-
+      When language models make decisions and interact, what drives their actions, and how do those actions affect people
+      and other participants? We combine computable mechanisms, model evaluation, and behavioral experiments to study
+      mechanism consistency, behavioral change under feedback, and differences across groups. Prior work on human-AI
+      co-learning also provides a methodological foundation for studying longer-term human-agent interaction.
+    questions:
+      - zh: 当激励、信息相关性或环境参数改变时，智能体的选择是否仍符合机制逻辑？如何区分结果碰巧正确与稳定的机制理解？
+        en: When incentives, information correlations, or environmental parameters change, do agents' choices remain consistent with the underlying mechanism? How can we distinguish accidentally correct outcomes from robust mechanism understanding?
+        papers:
+          - DBLP:conf/kdd/LiFJLLHD26
+      - zh: 长期人—智能体互动中，怎样的反馈和任务分工能够促进双方学习？如何衡量合作结束后的独立能力变化及不同人群之间的差异？
+        en: In longer-term human-agent interaction, which feedback and task arrangements support learning on both sides? How can we measure changes in independent performance after collaboration and differences across participant groups?
+        papers:
+          - Manual:journals/gdn/LuYHYZ25
+      - zh: 在具有群体差异的决策场景中，如何发现智能体的过度保护或能力低估，并让行为干预适应不同任务及文本、图像信息？
+        en: In decision settings involving heterogeneous groups, how can we detect over-protection or capability underestimation, and adapt interventions to different tasks and textual or visual information?
+        papers:
+          - Manual:conf/aaai/HuangYMJZ27
+
+projects:
+  - id: doctor
+    direction: multi-agent-optimization
+    title_zh: DoCtOR：定位失败，开展定向反思
+    title_en: DoCtOR — Failure Attribution and Targeted Reflection
+    summary_zh: >-
+      多智能体任务失败后，让所有参与者反思可能使原本正确的行为也被错误修改。
+      DoCtOR 先定位关键错误步骤和责任智能体，通过反事实推理生成修正，再让相关智能体开展定向反思。
+    summary_en: >-
+      Asking every agent to reflect after a failure can introduce misleading lessons for agents that acted correctly.
+      DoCtOR identifies the decisive error step and responsible agent, generates a correction through counterfactual
+      reasoning, and directs reflection to the agent involved.
+    contribution_zh: >-
+      将自动失败归因与反思优化连接起来，并在问答、图表理解和网页任务基准上评估。
+      研究还考察了只提供关键错误之后的轨迹进行反思的效果，为减少无关反思提供实验依据。
+    contribution_en: >-
+      The work connects automated failure attribution with reflection optimization and evaluates the approach on
+      question answering, chart understanding, and web-task benchmarks. It also examines reflection using only the
+      trajectory following the decisive error, providing evidence for reducing irrelevant reflection.
+    papers:
+      - Manual:conf/emnlp/WangHLLDP26
+
+  - id: shadows-in-the-code
+    direction: agent-data-security
+    title_zh: Shadows in the Code：协作开发中的隐含恶意行为
+    title_en: Shadows in the Code — Hidden Malicious Behavior in Collaborative Development
+    summary_zh: >-
+      看似满足需求的软件也可能隐藏危险行为。这项工作区分恶意用户利用正常智能体、正常用户遭遇恶意智能体两类情境，
+      构建隐含恶意行为注入的评估方法，并提出相应防御机制。
+    summary_en: >-
+      Software that appears to satisfy a request can still conceal harmful behavior. This work distinguishes malicious
+      users exploiting benign agents from benign users encountering malicious agents, develops an evaluation of implicit
+      malicious behavior injection, and proposes a corresponding defense.
+    contribution_zh: >-
+      在 ChatDev、MetaGPT 和 AgentVerse 中分析攻击与防御效果，揭示不同开发阶段和角色的风险差异，
+      为识别协作链中的关键风险点、集中保护关键智能体提供实验依据。
+    contribution_en: >-
+      Experiments in ChatDev, MetaGPT, and AgentVerse examine attack and defense effectiveness and reveal differences
+      in risk across development stages and roles. These findings support identifying critical risk points and focusing
+      protection on key agents in a collaborative workflow.
+    papers:
+      - DBLP:conf/aaai/WangHLLD26
+
+  - id: agentodrl
+    direction: agent-data-security
+    title_zh: AgentODRL：将数据使用规则转换为机器可读策略
+    title_en: AgentODRL — Translating Data-Use Rules into Machine-Readable Policies
+    summary_zh: >-
+      复杂的数据授权规则包含并列条件、嵌套关系和跨条款引用。AgentODRL 通过编排、拆分、重写与生成智能体协作，
+      将自然语言规则转换为开放数字权利语言 ODRL 策略，并结合语法校验与语义反思改进生成质量。
+    summary_en: >-
+      Complex data authorization rules contain parallel conditions, nested relationships, and references across clauses.
+      AgentODRL coordinates orchestration, decomposition, rewriting, and generation agents to translate natural-language
+      rules into Open Digital Rights Language (ODRL) policies, supported by syntax validation and semantic reflection.
+    contribution_zh: >-
+      构建包含 770 个数据空间用例的评测集，评估不同复杂度规则的语法与语义质量。
+      该工作为权限规则表达提供基础；将生成的策略落实为运行时权限检查，是进一步研究的问题。
+    contribution_en: >-
+      A benchmark of 770 data-space use cases evaluates syntactic and semantic quality across levels of policy complexity.
+      The work provides a foundation for expressing authorization rules; enforcing generated policies through runtime
+      permission checks remains a further research question.
+    papers:
+      - DBLP:conf/aaai/ZhongHD26
+
+  - id: mechanism-understanding
+    direction: agent-behavior
+    title_zh: 从结果到机制：智能体是否理解数据外部性？
+    title_en: From Outcomes to Mechanisms — Do Agents Understand Data Externalities?
+    summary_zh: >-
+      决策结果看似正确，并不必然意味着理解了背后的机制。这项工作将大模型作为数据市场中的决策智能体，
+      用可复现的理性求解器提供参照，分别考察结果、策略结构、参数变化下的方向一致性，以及反馈后的动态稳定性。
+    summary_en: >-
+      A seemingly correct decision does not necessarily demonstrate understanding of its underlying mechanism.
+      This work places language models in a data-market decision setting and uses a reproducible rational solver as a
+      reference, separately examining outcomes, strategic structure, directional consistency under parameter changes,
+      and dynamic stability under feedback.
+    contribution_zh: >-
+      在 12 个模型上展示仅看最终结果可能高估机制理解，并通过信息提示、参数扰动和机制反馈定位误差。
+      研究提供了可计算、可诊断的智能体行为评测思路。
+    contribution_en: >-
+      Evaluation across 12 models shows how terminal outcome scores can overestimate mechanism understanding.
+      Prompt variation, parameter perturbations, and mechanism feedback help diagnose errors, providing an approach
+      to agent evaluation with computable reference solutions and interpretable diagnostics.
+    papers:
+      - DBLP:conf/kdd/LiFJLLHD26
+
+  - id: human-ai-co-learning
+    direction: agent-behavior
+    title_zh: 人机共学：协作后能否各自进步？
+    title_en: Human-AI Co-Learning — Can Both Partners Improve After Collaboration?
+    summary_zh: >-
+      协作当下表现更好，并不等于人和 AI 都获得了可独立使用的知识。
+      这项研究通过三个在线、两阶段行为实验，在情绪分类任务中考察“人向 AI 学习”和“AI 向人学习”，
+      并分析反馈、协作流程与认知反思能力的影响。
+    summary_en: >-
+      Better performance during collaboration does not necessarily mean that both a person and an AI acquire knowledge
+      they can use independently. Three online, two-stage behavioral experiments examine learning in both directions
+      on emotion-classification tasks, including the effects of feedback, workflow, and cognitive reflection.
+    contribution_zh: >-
+      揭示双向学习并非自然发生，协作设计对不同学习路径和人群可能产生不同甚至负面的影响。
+      这一人机协作证据为研究长期人—智能体互动提供方法基础，其向自主智能体场景的迁移仍需检验。
+    contribution_en: >-
+      The findings show that learning in both directions is not automatic, and collaboration design can have different,
+      sometimes negative, effects across learning pathways and participant groups. This human-AI evidence provides a
+      methodological foundation for longer-term human-agent interaction; transfer to autonomous agents remains to be tested.
+    papers:
+      - Manual:journals/gdn/LuYHYZ25
+
+  - id: older-adults-vlm-bias
+    direction: agent-behavior
+    title_zh: 老年群体并非同质：视觉语言模型的分层偏差
+    title_en: Older Adults Are Not a Monolith — Stratified Bias in Vision-Language Models
+    summary_zh: >-
+      将老年人视为单一群体，可能掩盖模型对不同特征人群的过度保护与能力低估。
+      这项工作构建 SIEDA 评测数据，考察养老相关决策任务中不同人群、文本与图像信息带来的偏差，
+      并利用决策理由追踪生成适应任务的干预提示。
+    summary_en: >-
+      Treating older adults as a single group can obscure over-protection and capability underestimation affecting
+      different subgroups. This work constructs SIEDA to examine bias across groups and textual or visual inputs in
+      eldercare decision tasks, and uses decision-rationale tracing to generate task-adaptive intervention prompts.
+    contribution_zh: >-
+      将群体差异和任务情境纳入视觉语言模型的公平性评测，并探索无需更新模型权重的推理阶段干预。
+      该论文已被 AAAI 2027 录用；其证据范围是所研究的视觉语言模型及养老决策任务。
+    contribution_en: >-
+      The work incorporates subgroup differences and task context into fairness evaluation of vision-language models
+      and explores inference-time interventions without updating model weights. Accepted at AAAI 2027, the paper's
+      evidence concerns the evaluated vision-language models and eldercare decision tasks.
+    papers:
+      - Manual:conf/aaai/HuangYMJZ27

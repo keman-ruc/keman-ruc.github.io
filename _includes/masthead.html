@@ -11,13 +11,23 @@
             <a href="{{ homepage_url | relative_url }}">{{ site.title }}</a>
           </li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
+            {% assign nav_url = link.url %}
+            {% assign nav_title = link.title %}
+            {% if link.lang == 'zh' and page.translation_zh %}
+              {% assign nav_url = page.translation_zh %}
+            {% elsif link.lang == 'en' and page.translation_en %}
+              {% assign nav_url = page.translation_en %}
+            {% elsif page.lang == 'en' and link.url_en %}
+              {% assign nav_url = link.url_en %}
+              {% assign nav_title = link.title_en | default: link.title %}
+            {% endif %}
+            {% if nav_url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item {% if page.url == link.url or page.url contains link.url and link.url != '/' %}selected{% endif %}">
-              <a href="{{ domain }}{{ link.url }}"{% if link.lang %} lang="{{ link.lang }}" hreflang="{{ link.lang }}"{% endif %}{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+            <li class="masthead__menu-item {% if page.url == nav_url %}selected{% endif %}">
+              <a href="{{ domain }}{{ nav_url }}"{% if link.lang %} lang="{{ link.lang }}" hreflang="{{ link.lang }}"{% endif %}{% if page.url == nav_url %} aria-current="page"{% endif %}>{{ nav_title }}</a>
             </li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">

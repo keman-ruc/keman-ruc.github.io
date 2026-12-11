@@ -1,0 +1,15 @@
+<ul class="research-paper-links">
+{%- for paper_id in include.papers -%}
+  {%- assign research_paper = site.data.publications | where: 'source_id', paper_id | first -%}
+  {%- if research_paper -%}
+  <li>
+    {%- if research_paper.url and research_paper.url != '' -%}
+      <a href="{{ research_paper.url | escape }}">{{ research_paper.title | escape }}</a>
+    {%- else -%}
+      <a href="{{ '/publications/' | relative_url }}#publication-{{ research_paper.id }}">{{ research_paper.title | escape }}</a>
+    {%- endif -%}
+    <span class="research-paper-year">({{ research_paper.year }}{%- if research_paper.citation contains 'Accepted for publication' -%} · {%- if page.lang == 'zh' -%}已录用{%- else -%}accepted{%- endif -%}{%- elsif research_paper.preprint -%} · {%- if page.lang == 'zh' -%}预印本{%- else -%}preprint{%- endif -%}{%- endif -%})</span>
+  </li>
+  {%- endif -%}
+{%- endfor -%}
+</ul>

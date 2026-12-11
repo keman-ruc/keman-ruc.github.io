@@ -5,13 +5,12 @@ lang: zh
 locale: zh_CN
 translation_zh: /
 translation_en: /en/
+description: "黄科满，中国人民大学副教授，研究大模型多智能体系统优化、智能体数据安全与智能体行为，常年招收假期科研实习生。"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
-
-## 个人信息
 
 **黄科满 (Keman Huang)**  
 副教授 | 中国人民大学吴玉章青年学者
@@ -20,6 +19,24 @@ redirect_from:
 Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 
 **研究生指导**：电子信息专业硕士生导师、博士生导师；管理科学与工程硕士生导师。
+
+我的研究聚焦于**大模型多智能体系统优化、智能体数据安全与智能体行为**。我结合系统构建、实验评估和行为研究，探索智能体如何更高效、可靠地协作，如何识别数据使用中的风险并控制访问权限，以及任务、环境与人类反馈如何影响智能体的决策和行为。
+
+<div class="profile-actions">
+  <a class="profile-action" href="#students">科研实习与申请</a>
+  <a class="profile-action" href="{{ '/projects/' | relative_url }}">了解代表性项目</a>
+</div>
+
+## 研究方向与问题
+
+以下问题连接我们已有的研究基础与希望继续探索的方向；每个问题下列出相关代表性论文。
+
+{% include research-directions.html %}
+
+<section id="students" class="student-invitation" aria-labelledby="students-title">
+  <h2 id="students-title">科研实习与申请</h2>
+  <p>我常年招收假期科研实习生，也欢迎对上述方向感兴趣、有意申请硕士或博士的同学联系。无论你的背景偏向计算机、人工智能、信息系统还是管理科学，只要愿意动手实现、认真阅读并提出问题，都欢迎交流。请来信至 <a href="mailto:Keman@ruc.edu.cn">Keman@ruc.edu.cn</a>，附上个人简历、相关项目或研究经历、希望探索的问题，以及可参与的时间和周期；邮件主题建议注明“科研实习／硕博申请 + 姓名 + 兴趣方向”。</p>
+</section>
 
 ## 学术身份
 
@@ -30,16 +47,6 @@ Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 - **CCF服务计算委员会** 执行委员
 - **全国智能技术社会应用与评估基础标准化工作组** 委员
 - **国际网络安全认证专家 (CISSP)**
-
-## 研究方向
-
-数智生态、数据安全、数据治理
-
-**研究范式**：采用基于案例分析、数据实证、模拟推演和社会实验等实验主义交叉学科研究范式，构建概念模型和数据表征双驱动的数智生态系统建模方法，研究数据价值释放与安全保护协同发展的数据治理体系，分析数字生态多尺度协同增长的机理和技术，以促进数字生态的健康良性发展。
-
-## 教育背景
-
-（待补充）
 
 ## 论文发表
 

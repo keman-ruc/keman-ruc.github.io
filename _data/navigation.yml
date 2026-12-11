@@ -16,6 +16,11 @@ main:
     url: /en/
     lang: en
 
+  - title: "代表性项目"
+    title_en: "Projects"
+    url: /projects/
+    url_en: /en/projects/
+
   - title: "Publications"
     url: /publications/
 

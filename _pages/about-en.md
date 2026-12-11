@@ -6,11 +6,10 @@ locale: en_US
 author_profile: true
 translation_zh: /
 translation_en: /en/
+description: "Keman Huang, Associate Professor at Renmin University of China. Research on LLM multi-agent systems, agent data security, and agent behavior. Vacation research internship applications are welcome year-round."
 redirect_from:
   - /en/about/
 ---
-
-## Personal Information
 
 **Keman Huang (黄科满)**<br>
 Associate Professor | Wu Yuzhang Young Scholar, Renmin University of China
@@ -19,6 +18,24 @@ School of Information, Renmin University of China<br>
 Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 
 **Graduate Supervision**: Master's and doctoral supervisor in Computer Science and Information System; master's supervisor in Management Science and Engineering.
+
+My research focuses on **LLM-based multi-agent system optimization, agent data security, and agent behavior**. Through system building, experimental evaluation, and behavioral research, I study how agents can collaborate efficiently and reliably, how to identify risks in data use and control access permissions, and how tasks, environments, and human feedback shape agents' decisions and behavior.
+
+<div class="profile-actions">
+  <a class="profile-action" href="#students">Research opportunities</a>
+  <a class="profile-action" href="{{ '/en/projects/' | relative_url }}">Explore selected projects</a>
+</div>
+
+## Research Directions and Questions
+
+These questions connect our existing research with directions we aim to explore. Relevant publications are listed beneath each question.
+
+{% include research-directions.html %}
+
+<section id="students" class="student-invitation" aria-labelledby="students-title">
+  <h2 id="students-title">Research Internships and Graduate Study</h2>
+  <p>I welcome applications year-round for research internships during university vacations, as well as enquiries from prospective master's and doctoral students interested in these topics. Students with backgrounds in computer science, AI, information systems, or management science are welcome, with an interest in building systems, reading critically, and asking research questions. Please email <a href="mailto:Keman@ruc.edu.cn">Keman@ruc.edu.cn</a> with your CV, relevant project or research experience, questions you would like to explore, and your availability and intended duration. A helpful subject line is “Research internship / Graduate enquiry + Name + Research interest”.</p>
+</section>
 
 ## Academic Affiliations and Professional Roles
 
@@ -29,16 +46,6 @@ Email: [Keman@ruc.edu.cn](mailto:Keman@ruc.edu.cn)
 - Executive Committee Member, **CCF Committee on Services Computing**
 - Member, **National Working Group on Fundamental Standardization for the Social Applications and Evaluation of Intelligent Technologies**
 - **Certified Information Systems Security Professional (CISSP)**
-
-## Research Interests
-
-Digital and intelligent ecosystems, data security, and data governance
-
-**Research Approach**: I adopt an experiment-oriented, interdisciplinary research approach that combines case studies, empirical data analysis, simulations, and social experiments. My work develops methods for modeling digital and intelligent ecosystems, jointly driven by conceptual models and data representations. I study data governance systems that coordinate the realization of data value with security and protection, and investigate the mechanisms and technologies supporting collaborative growth across multiple scales in digital ecosystems, with the aim of promoting their healthy development.
-
-## Education
-
-(To be added)
 
 ## Publications
 

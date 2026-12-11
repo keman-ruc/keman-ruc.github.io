@@ -1,0 +1,16 @@
+<div class="research-directions">
+{%- for direction in site.data.research.directions -%}
+  <section class="research-direction" id="research-{{ direction.id }}" aria-labelledby="direction-{{ direction.id }}">
+    <h3 id="direction-{{ direction.id }}"><span class="direction-number" aria-hidden="true">0{{ forloop.index }}</span> {%- if page.lang == 'zh' -%}{{ direction.title_zh }}{%- else -%}{{ direction.title_en }}{%- endif -%}</h3>
+    <p>{%- if page.lang == 'zh' -%}{{ direction.summary_zh }}{%- else -%}{{ direction.summary_en }}{%- endif -%}</p>
+    <ol class="research-questions">
+    {%- for question in direction.questions -%}
+      <li>
+        <p class="research-question">{%- if page.lang == 'zh' -%}{{ question.zh }}{%- else -%}{{ question.en }}{%- endif -%}</p>
+        {%- include research-paper-links.html papers=question.papers -%}
+      </li>
+    {%- endfor -%}
+    </ol>
+  </section>
+{%- endfor -%}
+</div>

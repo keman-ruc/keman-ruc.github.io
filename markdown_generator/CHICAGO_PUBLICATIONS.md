@@ -11,6 +11,19 @@ Publication titles remain in their original language. The `lang` front matter
 controls the language of correspondence notes; language navigation and alternate
 links connect the two homepages.
 
+Research questions and representative projects are maintained bilingually in
+`_data/research.yml`. Each question and project links to existing bibliography
+records by `source_id`; `_includes/research-paper-links.html` resolves titles,
+years, acceptance/preprint labels and URLs from the shared publication data.
+The project pages at `/projects/` and `/en/projects/` use the same project records.
+Keep completed findings distinct from future research questions when updating
+descriptions. Recruitment copy lives in the two homepage files.
+
+Template demonstration pages and assets remain in the repository but are
+excluded from Jekyll output in `_config.yml`. The sitemap lists only the active
+pages and real publication detail pages. Do not re-enable template CV, teaching,
+blog or portfolio content without replacing its examples with verified content.
+
 ## Update the bibliography
 
 1. Update `files/publications.bib` with the verified BibTeX records. The initial
